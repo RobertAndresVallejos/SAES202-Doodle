@@ -1,0 +1,1 @@
+<?php $location="../unauthorized.php"; header("location:".$location); ?>
